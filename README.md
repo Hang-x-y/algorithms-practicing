@@ -1,4 +1,4 @@
-//9.回文数
+//9.回文
 /*bool isPalindrome(int x) {
     int y=0;
     if(x<0||(x%10==0&&x!=0)){
